@@ -1,0 +1,178 @@
+<resources>
+
+    <!-- App name -->
+    <string name="app_name">决策助手</string>
+
+    <!-- Tabs -->
+    <string name="tab_wheel">转盘</string>
+    <string name="tab_number">数字</string>
+    <string name="tab_history">历史</string>
+    <string name="tab_settings">设置</string>
+
+    <!-- Wheel fragment -->
+    <string name="wheel_title">快捷决策</string>
+    <string name="more_categories">更多类别</string>
+
+    <!-- Category button default -->
+    <string name="category_button_placeholder">类别</string>
+
+    <!-- Category names -->
+    <string name="category_food">美食</string>
+    <string name="category_milk_tea">奶茶</string>
+    <string name="category_fun">玩乐</string>
+    <string name="category_travel">旅行目的地</string>
+    <string name="category_movie">电影类型</string>
+    <string name="category_color">颜色</string>
+
+    <string name="category_books">书籍</string>
+    <string name="category_zodiac">星座</string>
+    <string name="category_sports">运动</string>
+    <string name="category_time">时间</string>
+
+    <!-- Category wheel activity -->
+    <string name="btn_back">返回</string>
+    <string name="btn_spin">开始抽选</string>
+    <string name="btn_edit_options">编辑选项</string>
+    <string name="title_category_placeholder">类别</string>
+    <string name="no_options">暂无选项</string>
+    <string name="result_label_empty">结果：暂无选项</string>
+    <string name="result_label_format">结果：%1$s</string>
+
+    <!-- Edit options -->
+    <string name="edit_title_prefix">编辑：%1$s</string>
+    <string name="edit_placeholder_new_option">新的选项</string>
+    <string name="btn_add">添加</string>
+    <string name="btn_save">保存</string>
+    <string name="option_label_placeholder">选项</string>
+
+    <!-- 更多类别 / 管理类别 -->
+    <string name="more_categories_title">全部类别</string>
+    <string name="hint_new_category">新类别名称</string>
+    <string name="btn_add_category">添加</string>
+
+    <string name="category_show_on_home">显示在首页</string>
+
+    <string name="dialog_rename_category">重命名类别</string>
+    <string name="dialog_delete_category_title">删除类别</string>
+    <string name="dialog_delete_category_message">确认删除“%1$s”吗？</string>
+
+    <string name="btn_cancel">取消</string>
+    <string name="btn_delete">删除</string>
+
+    <!-- History -->
+    <string name="history_type">类型：</string>
+    <string name="history_content">内容：</string>
+    <string name="history_time">时间：</string>
+    <string name="history_clear">清空历史</string>
+    <string name="history_type_wheel">转盘</string>
+    <string name="history_type_number">随机数</string>
+
+    <!-- Random number -->
+    <string name="random_min_hint">最小值</string>
+    <string name="random_max_hint">最大值</string>
+    <string name="random_generate">生成</string>
+    <string name="random_result_placeholder">结果：</string>
+    <string name="random_result_value">结果：%1$d</string>
+
+    <!-- Settings -->
+    <string name="settings_title">语言设置</string>
+    <string name="settings_lang_zh">中文</string>
+    <string name="settings_lang_en">英文</string>
+
+    <!-- ====== 美食选项 ====== -->
+    <string name="food_hotpot">火锅</string>
+    <string name="food_bbq">烧烤</string>
+    <string name="food_grilled_meat">烤肉</string>
+    <string name="food_buffet">自助餐</string>
+    <string name="food_sushi">寿司</string>
+    <string name="food_western">西餐</string>
+    <string name="food_fast_food">快餐</string>
+    <string name="food_sichuan">川菜</string>
+    <string name="food_hunan">湘菜</string>
+    <string name="food_xinjiang">新疆菜</string>
+    <string name="food_cantonese_dim_sum">早茶/点心</string>
+    <string name="food_noodles">面馆</string>
+
+    <!-- ====== 奶茶/饮品品牌 ====== -->
+    <string name="milk_tea_mixue">蜜雪冰城</string>
+    <string name="milk_tea_heytea">喜茶</string>
+    <string name="milk_tea_nayuki">奈雪的茶</string>
+    <string name="milk_tea_coco">CoCo都可</string>
+    <string name="milk_tea_lelecha">乐乐茶</string>
+    <string name="milk_tea_chayan">茶颜悦色</string>
+    <string name="milk_tea_chabaidao">茶百道</string>
+    <string name="milk_tea_guming">古茗</string>
+    <string name="milk_tea_shuyi">书亦烧仙草</string>
+    <string name="milk_tea_yidiandian">一点点</string>
+    <string name="milk_tea_qifentian">7分甜</string>
+    <string name="milk_tea_hushangayi">沪上阿姨</string>
+    <string name="milk_tea_macau_imperial">澳门皇茶</string>
+    <string name="milk_tea_gongcha">贡茶</string>
+    <string name="milk_tea_the_alley">鹿角巷</string>
+    <string name="milk_tea_tiger_sugar">老虎堂</string>
+    <string name="milk_tea_koi">KOI奶茶</string>
+    <string name="milk_tea_happy_lemon">快乐柠檬</string>
+    <string name="milk_tea_auntea_jenny">阿姨奶茶</string>
+    <string name="milk_tea_kudi">库迪咖啡</string>
+    <string name="milk_tea_luckin">瑞幸咖啡</string>
+    <string name="milk_tea_pacific">太平洋咖啡</string>
+    <string name="milk_tea_starbucks">星巴克</string>
+    <string name="milk_tea_mstand">M Stand</string>
+
+    <!-- ====== 玩乐选项 ====== -->
+    <string name="fun_massage">按摩</string>
+    <string name="fun_spa_bath">洗浴/SPA</string>
+    <string name="fun_ktv">KTV</string>
+    <string name="fun_script_killing">剧本杀</string>
+    <string name="fun_escape_room">密室逃脱</string>
+    <string name="fun_private_cinema">私人影院</string>
+    <string name="fun_internet_cafe">网吧</string>
+    <string name="fun_board_game_cafe">桌游吧</string>
+    <string name="fun_chess_cards">棋牌/麻将</string>
+    <string name="fun_camping">露营</string>
+    <string name="fun_bowling">保龄球</string>
+    <string name="fun_bar">酒吧</string>
+
+    <!-- ====== 旅行目的地 ====== -->
+    <string name="travel_japan">日本</string>
+    <string name="travel_hongkong">香港</string>
+    <string name="travel_macau">澳门</string>
+    <string name="travel_thailand">泰国</string>
+    <string name="travel_singapore">新加坡</string>
+    <string name="travel_korea">韩国</string>
+    <string name="travel_sanya">三亚</string>
+    <string name="travel_yunnan">云南</string>
+    <string name="travel_beijing">北京</string>
+    <string name="travel_shanghai">上海</string>
+    <string name="travel_chengdu">成都</string>
+    <string name="travel_chongqing">重庆</string>
+
+    <!-- ====== 电影类型 ====== -->
+    <string name="movie_action">动作片</string>
+    <string name="movie_comedy">喜剧片</string>
+    <string name="movie_romance">爱情片</string>
+    <string name="movie_scifi">科幻片</string>
+    <string name="movie_horror">恐怖片</string>
+    <string name="movie_thriller">悬疑片</string>
+    <string name="movie_animation">动画片</string>
+    <string name="movie_documentary">纪录片</string>
+    <string name="movie_crime">犯罪片</string>
+    <string name="movie_adventure">冒险片</string>
+    <string name="movie_fantasy">奇幻片</string>
+    <string name="movie_family">合家欢</string>
+
+    <!-- ====== 颜色选项 ====== -->
+    <string name="color_red">红色</string>
+    <string name="color_orange">橙色</string>
+    <string name="color_yellow">黄色</string>
+    <string name="color_green">绿色</string>
+    <string name="color_cyan">青色</string>
+    <string name="color_blue">蓝色</string>
+    <string name="color_purple">紫色</string>
+    <string name="color_pink">粉色</string>
+    <string name="color_black">黑色</string>
+    <string name="color_white">白色</string>
+    <string name="color_grey">灰色</string>
+    <string name="color_brown">棕色</string>
+
+</resources>

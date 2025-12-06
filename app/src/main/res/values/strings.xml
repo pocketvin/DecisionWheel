@@ -1,0 +1,178 @@
+<resources>
+
+    <!-- App name -->
+    <string name="app_name">Decision Wheel</string>
+
+    <!-- Tabs -->
+    <string name="tab_wheel">Wheel</string>
+    <string name="tab_number">Number</string>
+    <string name="tab_history">History</string>
+    <string name="tab_settings">Settings</string>
+
+    <!-- Wheel fragment -->
+    <string name="wheel_title">Quick decisions</string>
+    <string name="more_categories">More categories</string>
+
+    <!-- Category button default -->
+    <string name="category_button_placeholder">Category</string>
+
+    <!-- Category names (internal name -> display text) -->
+    <string name="category_food">Food</string>
+    <string name="category_milk_tea">Milk tea</string>
+    <string name="category_fun">Fun</string>
+    <string name="category_travel">Travel destination</string>
+    <string name="category_movie">Movie genre</string>
+    <string name="category_color">Color</string>
+
+    <string name="category_books">Books</string>
+    <string name="category_zodiac">Zodiac signs</string>
+    <string name="category_sports">Sports</string>
+    <string name="category_time">Time</string>
+
+    <!-- Category wheel activity -->
+    <string name="btn_back">Back</string>
+    <string name="btn_spin">Spin</string>
+    <string name="btn_edit_options">Edit options</string>
+    <string name="title_category_placeholder">Category</string>
+    <string name="no_options">No options</string>
+    <string name="result_label_empty">Result: No options</string>
+    <string name="result_label_format">Result: %1$s</string>
+
+    <!-- Edit options -->
+    <string name="edit_title_prefix">Edit: %1$s</string>
+    <string name="edit_placeholder_new_option">New option</string>
+    <string name="btn_add">Add</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_delete">Delete</string>
+    <string name="option_label_placeholder">Option</string>
+
+    <!-- More categories / manage categories -->
+    <string name="more_categories_title">All categories</string>
+    <string name="hint_new_category">New category name</string>
+    <string name="btn_add_category">Add</string>
+
+    <string name="category_show_on_home">Show on home</string>
+
+    <string name="dialog_rename_category">Rename category</string>
+    <string name="dialog_delete_category_title">Delete category</string>
+    <string name="dialog_delete_category_message">Delete "%1$s" ?</string>
+
+    <string name="btn_cancel">Cancel</string>
+
+    <!-- History -->
+    <string name="history_type">Type:</string>
+    <string name="history_content">Content:</string>
+    <string name="history_time">Time:</string>
+    <string name="history_clear">Clear history</string>
+    <string name="history_type_wheel">Wheel</string>
+    <string name="history_type_number">Number</string>
+
+    <!-- Random number -->
+    <string name="random_min_hint">Min</string>
+    <string name="random_max_hint">Max</string>
+    <string name="random_generate">Generate</string>
+    <string name="random_result_placeholder">Result:</string>
+    <string name="random_result_value">Result: %1$d</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Language</string>
+    <string name="settings_lang_zh">Chinese</string>
+    <string name="settings_lang_en">English</string>
+
+    <!-- ====== Food options ====== -->
+    <string name="food_hotpot">Hotpot</string>
+    <string name="food_bbq">BBQ</string>
+    <string name="food_grilled_meat">Grilled meat</string>
+    <string name="food_buffet">Buffet</string>
+    <string name="food_sushi">Sushi</string>
+    <string name="food_western">Western food</string>
+    <string name="food_fast_food">Fast food</string>
+    <string name="food_sichuan">Sichuan cuisine</string>
+    <string name="food_hunan">Hunan cuisine</string>
+    <string name="food_xinjiang">Xinjiang cuisine</string>
+    <string name="food_cantonese_dim_sum">Cantonese dim sum</string>
+    <string name="food_noodles">Noodles</string>
+
+    <!-- ====== Milk tea / drink brands ====== -->
+    <string name="milk_tea_mixue">Mixue Bingcheng</string>
+    <string name="milk_tea_heytea">HEYTEA</string>
+    <string name="milk_tea_nayuki">Nayuki</string>
+    <string name="milk_tea_coco">CoCo</string>
+    <string name="milk_tea_lelecha">LeLeCha</string>
+    <string name="milk_tea_chayan">Cha Yan Yue Se</string>
+    <string name="milk_tea_chabaidao">Cha Baidao</string>
+    <string name="milk_tea_guming">Gu Ming</string>
+    <string name="milk_tea_shuyi">Shu Yi Bobo Tea</string>
+    <string name="milk_tea_yidiandian">Yi Dian Dian</string>
+    <string name="milk_tea_qifentian">7 Fen Tian</string>
+    <string name="milk_tea_hushangayi">Hu Shang A Yi</string>
+    <string name="milk_tea_macau_imperial">Macau Imperial Tea</string>
+    <string name="milk_tea_gongcha">Gong Cha</string>
+    <string name="milk_tea_the_alley">The Alley</string>
+    <string name="milk_tea_tiger_sugar">Tiger Sugar</string>
+    <string name="milk_tea_koi">KOI Thé</string>
+    <string name="milk_tea_happy_lemon">Happy Lemon</string>
+    <string name="milk_tea_auntea_jenny">Auntea Jenny</string>
+    <string name="milk_tea_kudi">Kudi Coffee</string>
+    <string name="milk_tea_luckin">Luckin Coffee</string>
+    <string name="milk_tea_pacific">Pacific Coffee</string>
+    <string name="milk_tea_starbucks">Starbucks</string>
+    <string name="milk_tea_mstand">M Stand</string>
+
+    <!-- ====== Fun options ====== -->
+    <string name="fun_massage">Massage</string>
+    <string name="fun_spa_bath">Spa / bath</string>
+    <string name="fun_ktv">KTV</string>
+    <string name="fun_script_killing">Script murder game</string>
+    <string name="fun_escape_room">Escape room</string>
+    <string name="fun_private_cinema">Private cinema</string>
+    <string name="fun_internet_cafe">Internet cafe</string>
+    <string name="fun_board_game_cafe">Board game café</string>
+    <string name="fun_chess_cards">Chess &amp; cards / Mahjong</string>
+    <string name="fun_camping">Camping</string>
+    <string name="fun_bowling">Bowling</string>
+    <string name="fun_bar">Bar</string>
+
+    <!-- ====== Travel destination options ====== -->
+    <string name="travel_japan">Japan</string>
+    <string name="travel_hongkong">Hong Kong</string>
+    <string name="travel_macau">Macau</string>
+    <string name="travel_thailand">Thailand</string>
+    <string name="travel_singapore">Singapore</string>
+    <string name="travel_korea">South Korea</string>
+    <string name="travel_sanya">Sanya</string>
+    <string name="travel_yunnan">Yunnan</string>
+    <string name="travel_beijing">Beijing</string>
+    <string name="travel_shanghai">Shanghai</string>
+    <string name="travel_chengdu">Chengdu</string>
+    <string name="travel_chongqing">Chongqing</string>
+
+    <!-- ====== Movie genres ====== -->
+    <string name="movie_action">Action</string>
+    <string name="movie_comedy">Comedy</string>
+    <string name="movie_romance">Romance</string>
+    <string name="movie_scifi">Sci-fi</string>
+    <string name="movie_horror">Horror</string>
+    <string name="movie_thriller">Thriller / suspense</string>
+    <string name="movie_animation">Animation</string>
+    <string name="movie_documentary">Documentary</string>
+    <string name="movie_crime">Crime</string>
+    <string name="movie_adventure">Adventure</string>
+    <string name="movie_fantasy">Fantasy</string>
+    <string name="movie_family">Family</string>
+
+    <!-- ====== Color options ====== -->
+    <string name="color_red">Red</string>
+    <string name="color_orange">Orange</string>
+    <string name="color_yellow">Yellow</string>
+    <string name="color_green">Green</string>
+    <string name="color_cyan">Cyan</string>
+    <string name="color_blue">Blue</string>
+    <string name="color_purple">Purple</string>
+    <string name="color_pink">Pink</string>
+    <string name="color_black">Black</string>
+    <string name="color_white">White</string>
+    <string name="color_grey">Grey</string>
+    <string name="color_brown">Brown</string>
+
+</resources>
